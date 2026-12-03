@@ -1,6 +1,6 @@
 # TDF capture recipes
 
-TDF (Tree Document Format) keeps web pages in portable `.tdf` archives for local replay. Tree Grower captures them for $60 every two years; Tree Player opens them for free. [Get Tree Grower](https://trees.dosaygo.com/go/gh-tdf-recipes-readme?to=buy).
+TDF (Tree Document Format) keeps web pages in portable `.tdf` archives for local replay. Tree Grower captures them for $60 every two years, with a free 30-day trial for one computer and no card required; Tree Player opens them for free. [Try or buy Tree Grower](https://trees.dosaygo.com/go/gh-tdf-capture-recipes-readme?to=buy).
 
 ## Get ready
 
